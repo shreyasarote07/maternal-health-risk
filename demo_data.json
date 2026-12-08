@@ -1,0 +1,165 @@
+{
+  "demo_patients": [
+    {
+      "case_id": "DEMO-GREEN-01",
+      "scenario": "Routine Low-Risk ANC Visit",
+      "expected_mcp_sticker": "GREEN",
+      "patient": {
+        "name": "Priya Deshmukh",
+        "abha_id": "91-4821-3309-1120",
+        "age": 24,
+        "trimester": 2,
+        "village": "Pohegaon",
+        "phone": "+919823011101"
+      },
+      "vitals": {
+        "systolic_bp": 115,
+        "diastolic_bp": 75,
+        "blood_sugar_mmol": 6.5,
+        "body_temp_f": 98.4,
+        "heart_rate": 76,
+        "hemoglobin_g_dl": 11.4
+      },
+      "checklist": {
+        "severe_anemia": false,
+        "previous_c_section": false,
+        "history_stillbirth": false,
+        "multiple_pregnancy": false,
+        "hypothyroidism": false,
+        "gestational_diabetes": false,
+        "danger_signs": []
+      }
+    },
+    {
+      "case_id": "DEMO-YELLOW-02",
+      "scenario": "Co-Morbid / Mid-Risk (9th-of-Month PMSMA Clinic)",
+      "expected_mcp_sticker": "YELLOW",
+      "patient": {
+        "name": "Sunita Jadhav",
+        "abha_id": "91-7712-4091-8834",
+        "age": 29,
+        "trimester": 2,
+        "village": "Suregaon",
+        "phone": "+919823011102"
+      },
+      "vitals": {
+        "systolic_bp": 125,
+        "diastolic_bp": 82,
+        "blood_sugar_mmol": 11.2,
+        "body_temp_f": 98.6,
+        "heart_rate": 84,
+        "hemoglobin_g_dl": 10.2
+      },
+      "checklist": {
+        "severe_anemia": false,
+        "previous_c_section": false,
+        "history_stillbirth": false,
+        "multiple_pregnancy": false,
+        "hypothyroidism": true,
+        "gestational_diabetes": true,
+        "danger_signs": []
+      }
+    },
+    {
+      "case_id": "DEMO-BLUE-03",
+      "scenario": "Pregnancy-Induced Hypertension (PIH Alert)",
+      "expected_mcp_sticker": "BLUE",
+      "patient": {
+        "name": "Kavita Shinde",
+        "abha_id": "91-5504-9120-6641",
+        "age": 31,
+        "trimester": 3,
+        "village": "Sanvatsar",
+        "phone": "+919823011103"
+      },
+      "vitals": {
+        "systolic_bp": 146,
+        "diastolic_bp": 94,
+        "blood_sugar_mmol": 7.4,
+        "body_temp_f": 98.6,
+        "heart_rate": 88,
+        "hemoglobin_g_dl": 10.8
+      },
+      "checklist": {
+        "severe_anemia": false,
+        "previous_c_section": true,
+        "history_stillbirth": false,
+        "multiple_pregnancy": false,
+        "hypothyroidism": false,
+        "gestational_diabetes": false,
+        "danger_signs": []
+      }
+    },
+    {
+      "case_id": "DEMO-RED-04",
+      "scenario": "Offline Emergency (Run in Airplane Mode during Live Demo)",
+      "expected_mcp_sticker": "RED",
+      "patient": {
+        "name": "Aarti Pawar",
+        "abha_id": "",
+        "age": 19,
+        "trimester": 3,
+        "village": "Yesgaon",
+        "phone": "+919823011104"
+      },
+      "vitals": {
+        "systolic_bp": 168,
+        "diastolic_bp": 112,
+        "blood_sugar_mmol": 13.5,
+        "body_temp_f": 100.8,
+        "heart_rate": 106,
+        "hemoglobin_g_dl": 6.4
+      },
+      "checklist": {
+        "severe_anemia": true,
+        "previous_c_section": false,
+        "history_stillbirth": false,
+        "multiple_pregnancy": false,
+        "hypothyroidism": false,
+        "gestational_diabetes": false,
+        "danger_signs": [
+          "Severe headache / blurred vision",
+          "Reduced fetal movement"
+        ]
+      }
+    }
+  ],
+  "referral_facilities": [
+    {
+      "facility_id": "PHC-01",
+      "name": "PHC Pohegaon",
+      "type": "Primary Health Centre (PHC)",
+      "distance_km": 4.2,
+      "emergency_contact": "+912423222101",
+      "has_fru": false,
+      "ambulance_service": "108 / 102"
+    },
+    {
+      "facility_id": "FRU-01",
+      "name": "Rural Hospital Kopargaon (FRU)",
+      "type": "First Referral Unit (FRU)",
+      "distance_km": 9.8,
+      "emergency_contact": "+912423222204",
+      "has_fru": true,
+      "ambulance_service": "108 / 102"
+    },
+    {
+      "facility_id": "FRU-02",
+      "name": "Sub-District Hospital Shrirampur (FRU)",
+      "type": "First Referral Unit (FRU)",
+      "distance_km": 28.5,
+      "emergency_contact": "+912422222308",
+      "has_fru": true,
+      "ambulance_service": "108 / 102"
+    },
+    {
+      "facility_id": "DH-01",
+      "name": "District Civil Hospital Ahilyanagar",
+      "type": "District Hospital (Tertiary)",
+      "distance_km": 68.0,
+      "emergency_contact": "+912412345600",
+      "has_fru": true,
+      "ambulance_service": "108"
+    }
+  ]
+}
